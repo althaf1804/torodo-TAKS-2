@@ -1,0 +1,10 @@
+test,failed_runs,executed_runs,fail_rate_pct
+tests.test_search.SearchFilterTest.test_sleeper_filter_excludes_seater,21,74,28.4
+tests.test_reports.ReportTest.test_daily_report_header_uses_ist_date,21,74,28.4
+tests.test_search.SearchPerfTest.test_search_100_routes_under_2s,13,74,17.6
+tests.test_refunds.RefundGstTest.test_gst_refunded_on_full_cancellation,12,74,16.2
+tests.test_export.ExportTest.test_export_file_path_in_report,11,71,15.5
+tests.test_holds.HoldTest.test_hold_expires_after_ttl,9,74,12.2
+tests.test_notifications.SmsSandboxTest.test_send_booking_sms_via_sandbox,9,74,12.2
+tests.test_seatmap.SeatmapDefaultTest.test_default_sleeper_layout_has_36_bookable_berths,7,74,9.5
+tests.test_pnr.PnrTest.test_2000_pnrs_are_unique,3,74,4.1
